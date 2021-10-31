@@ -1,4 +1,4 @@
-### Group Members:
+Group Members:
 
 - (201911406) Utku Yılmaz ([@utkuy-ceng](https://github.com/utkuy-ceng "@utkuy-ceng"))
 - (201811291) Emre Can Aşık ([@heisanengineer](https://github.com/heisanengineer "@heisanengineer"))
