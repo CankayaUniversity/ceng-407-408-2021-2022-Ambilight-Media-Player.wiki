@@ -11,10 +11,10 @@ Oct 31, 2020, **version 1.0**
 
 [Table of Contents](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#table-of-contents)
 
-- [Öz](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#%C3%96z)
-- [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#abstract)
-- [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#introduction)
-- [Development Environment](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#1development-environment)
+- [Öz](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#%C3%96z)
+- [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#abstract)
+- [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#introduction)
+- [Development Environment](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/#1development-environment)
   * [Video Ambient Lighting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#avideo-ambient-lighting)
   * [VLC Media Player](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#bvlc-media-player)
   * [Python](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#cpython)
