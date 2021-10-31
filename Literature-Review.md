@@ -1,3 +1,32 @@
+**Utku Yılmaz**, **Emre Can Aşık**, **Elif Akçayır**, **Ayhan Arıcı**
+
+{_c1911406_, _c1811291_, _c1811251_, _c1811252_}@**student.cankaya.edu.tr**
+
+Department of Computer Engineering, Çankaya University
+
+Oct 31, 2020, **version 1.0**
+
+
+## Table of Contents
+
+[Table of Contents](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#table-of-contents)
+
+- [Öz](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#%C3%96z)
+- [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#abstract)
+- [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#introduction)
+- [Development Environment](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#1development-environment)
+  * [Video Ambient Lighting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#avideo-ambient-lighting)
+  * [VLC Media Player](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#bvlc-media-player)
+  * [Python](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#cpython)
+  * [Yeelight API / Library](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#dyeelight-api--library)
+- [Related Works](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#2related-works)
+  * [Philips Ambilight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#aphilips-ambilight)
+  * [Lightberry](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#blightberry)
+  * [Dream Color Backlight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#cdream-color-backlight)
+- [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#3conclusion)
+- [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#4references)
+
+
 # Öz<br>
 Günümüz dünyası her geçen gün daha da modernleşmektedir. Akıllı cihazların hayatımızdaki konumları her geçen gün genişlemektedir. İletişim, temizlik, sağlık, eğlence, finans gibi birçok alanda akıllı cihazlardan faydalanmaktayız. Bu alanlarda ilerlemeler gerçekleştikçe artık evlerimizde de bu ihtiyacı hissetmeye başlamamız kaçınılmaz olmuştur. İnsanlar artık kendileri evde değilken evin temizlenmesini, havasının filtrelenmesini, sahip olduğu ürünlerin tazeliğini kontrol edebilmeyi kendilerince gereksinim olarak görmektedir. İnsanlar sadece bu teknolojiye sahip olmayı değil göze de hitap etmesini istemektedir. Günümüzde çoğunluğu gençler olmak üzere teknolojiye bağlı kalmayı başarabilmiş insanların evlerindeki bilgisayar, kulaklık, aydınlatma sistemleri, televizyon gibi birçok ürünün göze güzel gelmesi önemli bir kriter oluşturmaktadır. Bu ihtiyaçtan yola çıkarak bahsedilen ürünlerin birçoğunda RGB teknolojisi kullanılmaktadır. Bu proje insanların günlük hayatta kullandıkları bilgisayarlarından videolar izlerken ortamın bu videolardaki renkler kullanılarak aydınlatmasını ve bunu dinamik bir şekilde sağlamasını amaçlamaktadır. Kullanıcı ortam aydınlatması sayesinde kendini izlediği filmin, dizinin veya videonun içerisinde hissedebilir. Ortam aydınlatmasını masaüstü uygulaması aracılığı ile kontrol edebilecek ve kendi tercihlerini uygulayabileceği seçimler yapabilecektir.<br>
 Bu literatür taraması ile duyulan gereksinime yönelik bir sistemin nasıl tasarlanacağını, karşımıza çıkacak sorunlara çözümler üretebilmeyi, kullanışlı ve fiyat/performans dengesine sahip bir ürün ortaya çıkarabilmek için katmamız gerekenleri öğrenmeyi ve önceki çalışmaların özetini sunmayı hedefliyoruz.
