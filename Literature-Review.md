@@ -9,7 +9,7 @@ Oct 31, 2020, **version 1.0**
 
 ## Table of Contents
 
-[Table of Contents](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/_edit#table-of-contents)
+[Table of Contents](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review/#table-of-contents)
 
 - [Öz](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#%C3%96z)
 - [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#abstract)
