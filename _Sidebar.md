@@ -1,5 +1,5 @@
 - [Home](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/--Home)
-- Project Work Plan
+- [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Work-Plan)
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review)
 - Software Requirement Specification
 - Software Design Description
