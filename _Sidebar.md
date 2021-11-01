@@ -4,7 +4,7 @@
 - Software Requirement Specification
 - Software Design Description
 - [Project Web Site](https://ambilightbp.wixsite.com/project)
-- Project Report
+- CENG 407 Project Report
 - Test Plan
 - Installation Guide
 - User Manual
