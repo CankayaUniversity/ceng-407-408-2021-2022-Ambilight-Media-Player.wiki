@@ -1,15 +1,15 @@
 - [Home](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki)
 - [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Work-Plan)
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review)
-- Software Requirement Specification
-- Software Design Description
+- [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification)
+- [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Design-Description)
 - [Project Web Site](https://ambilightbp.wixsite.com/project)
-- CENG 407 Project Report
-- Test Plan
-- Installation Guide
-- User Manual
-- Test Plan Results
-- CENG 408 Project Report
-- Project Poster
-- Project Demo Video
-- ML Report
+- [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report)
+- [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Test-Plan)
+- [Installation Guide](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Installation-Guide)
+- [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/User-Manual)
+- [Test Plan Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Test-Plan-Results)
+- [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-408-Project-Report)
+- [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Poster)
+- [Project Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Demo-Video)
+- [ML Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/ML-Report)
