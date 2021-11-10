@@ -15,10 +15,9 @@ Oct 31, 2020, **version 1.0**
 - [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#abstract)
 - [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#introduction)
 - [Development Environment](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#1development-environment)
-  * [Video Ambient Lighting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#avideo-ambient-lighting)
-  * [VLC Media Player](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#bvlc-media-player)
   * [Python](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#cpython)
   * [Yeelight API / Library](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#dyeelight-api--library)
+
 - [Related Works](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#2related-works)
   * [Philips Ambilight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#aphilips-ambilight)
   * [Lightberry](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#blightberry)
@@ -40,16 +39,14 @@ Today, technological products are designed to meet many needs of people. With th
 We will be using the Python Programming Language for our project because this way we can create a Linux/Windows based project. In addition, Yeelight, the lamp we want to use, has its own Python library. The fact that it is more stable and readable compared to other languages has also been effective in this choice. Our team has experience with Python and is in constant communication with each other. Ultimately, we chose this language because the software environment we intend to develop and intermediary programs such as VLC, whose libraries we will use to play the video, interact well with Python.<br>
 # 1)	Development Environment<br>
 
-## a)	Video Ambient Lighting<br>
-
-## b)	VLC Media Player<br>
-VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols. [1] We can utilize the VLC media player with the help of Python as well. Python offers a supported module known as VLC. [2] Thanks to this module, we can play the video we want on python and use it as we want thanks to the program we will develop.
-
-## c)	Python<br>
+## a)	Python<br>
 Python[3] is a computer programming language often used to build websites and software, automate tasks, and conduct data analysis. Python is a general purpose language, meaning it can be used to create a variety of different programs and isn’t specialized for any specific problems. This versatility, along with its beginner-friendliness, has made it one of the most-used programming languages today[4]. Python on Windows, macOS, and Linux operating systems. Python can help with build management, bug tracking, and testing. Software developers can use Python to automate testing for new products or features. This was one of the reasons of our choice of Python as envoriment.
 
-## d)	Yeelight API / Library<br>
+## b)	Yeelight API / Library<br>
 The YeeLight Python library is a small library that lets you control your YeeLight RGB LED bulbs over WiFi [5]. Yeelight smart devices allow  users who are willing to play with the device with their own softwares.
+
+## c)	K-Means<br>
+## d)	PyQt5<br>
 # 2)	Related Works<br>
 
 ## a)	Philips Ambilight<br>
