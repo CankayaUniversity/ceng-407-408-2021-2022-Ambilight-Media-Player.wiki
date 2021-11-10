@@ -19,14 +19,14 @@ Oct 31, 2020, **version 1.0**
   * [Yeelight API](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#byeelight-api--library)
   * [K-Means](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#ck-means)
   * [PyQt5](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#dpyqt5)
+  * [OpenCV](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#eopencv)
 
 
 - [Related Works](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#2related-works)
   * [Philips Ambilight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#aphilips-ambilight)
   * [Lightberry](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#blightberry)
   * [Dream Color Backlight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#cdream-color-backlight)
-- [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#3conclusion)
-- [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#4references)
+- [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#3references)
 
 
 # Öz<br>
@@ -63,6 +63,5 @@ OpenCV is a large open-source library for image processing, computer vision, and
 ## b)	Lightberry<br>
 ## c)	Dream Color Backlight<br>
 
-# 3)	Conclusion<br>
 
-# 4)	References<br>
+# 3)	References<br>
