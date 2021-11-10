@@ -49,6 +49,7 @@ Python[3] is a computer programming language often used to build websites and so
 The YeeLight Python library is a small library that lets you control your YeeLight RGB LED bulbs over WiFi [5]. Yeelight smart devices allow  users who are willing to play with the device with their own softwares.
 
 ## c)	K-Means<br>
+Clustering is a collection of methods for dividing data into groups, or clusters. Clusters are roughly described as collections of data objects that are more comparable to each other than to data objects from other clusters. Kmeans Algorithm is an Iterative algorithm that divides a group of n datasets into k subgroups /clusters based on the similarity and their mean distance from the centroid of that particular subgroup/ formed. In our project, we will use this python library to find the color intensities in the image we get from the video, and to convert them into a result by clustering.
 ## d)	PyQt5<br>
 # 2)	Related Works<br>
 
