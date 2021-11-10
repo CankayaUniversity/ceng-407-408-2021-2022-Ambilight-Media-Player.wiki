@@ -43,19 +43,19 @@ We will be using the Python Programming Language for our project because this wa
 # 1)	Development Environment<br>
 
 ## a)	Python<br>
-Python[1] is a computer programming language often used to build websites and software, automate tasks, and conduct data analysis. Python is a general purpose language, meaning it can be used to create a variety of different programs and isn’t specialized for any specific problems. This versatility, along with its beginner-friendliness, has made it one of the most-used programming languages today[2]. Python on Windows, macOS, and Linux operating systems. Python can help with build management, bug tracking, and testing. Software developers can use Python to automate testing for new products or features. This was one of the reasons of our choice of Python as envoriment.
+Python **[1]** is a computer programming language often used to build websites and software, automate tasks, and conduct data analysis. Python is a general purpose language, meaning it can be used to create a variety of different programs and isn’t specialized for any specific problems. This versatility, along with its beginner-friendliness, has made it one of the most-used programming languages today. **[2]** Python on Windows, macOS, and Linux operating systems. Python can help with build management, bug tracking, and testing. Software developers can use Python to automate testing for new products or features. This was one of the reasons of our choice of Python as envoriment.
 
 ## b)	Yeelight API / Library<br>
-The YeeLight Python library is a small library that lets you control your YeeLight RGB LED bulbs over WiFi [3]. Yeelight smart devices allow  users who are willing to play with the device with their own softwares.
+The YeeLight Python library is a small library that lets you control your YeeLight RGB LED bulbs over WiFi. **[3]** Yeelight smart devices allow  users who are willing to play with the device with their own softwares.
 
 ## c)	K-Means<br>
-Clustering is a collection of methods for dividing data into groups, or clusters. Clusters are roughly described as collections of data objects that are more comparable to each other than to data objects from other clusters[4]. Kmeans Algorithm is an Iterative algorithm that divides a group of n datasets into k subgroups /clusters based on the similarity and their mean distance from the centroid of that particular subgroup/ formed. In our project, we will use this python library to find the color intensities in the image we get from the video, and to convert them into a result by clustering[5].
+Clustering is a collection of methods for dividing data into groups, or clusters. Clusters are roughly described as collections of data objects that are more comparable to each other than to data objects from other clusters. **[4]** Kmeans Algorithm is an Iterative algorithm that divides a group of n datasets into k subgroups /clusters based on the similarity and their mean distance from the centroid of that particular subgroup/ formed. In our project, we will use this python library to find the color intensities in the image we get from the video, and to convert them into a result by clustering. **[5]**
 
 ## d)	PyQt5<br>
-PyQt is a GUI module that integrates the Qt C++ cross-platform framework to the Python language.  Qt is more than just a graphical user interface toolkit, which is why it includes abstractions for network sockets and threads, as well as Unicode, SQL, databases, SVG, OpenGL, XML, an operational web browser, a service system, and a large number of GUI widgets[6]. Also Qt Designer tool can be used to create and develop an interface for Ambilight Media Player.
+PyQt is a GUI module that integrates the Qt C++ cross-platform framework to the Python language.  Qt is more than just a graphical user interface toolkit, which is why it includes abstractions for network sockets and threads, as well as Unicode, SQL, databases, SVG, OpenGL, XML, an operational web browser, a service system, and a large number of GUI widgets. **[6]** Also Qt Designer tool can be used to create and develop an interface for Ambilight Media Player.
 
 ## e)	OpenCV<br>
-OpenCV is a large open-source library for image processing, computer vision, and machine learning. Python, C++, Java, and other programming languages are supported by OpenCV. It can analyze images and videos to recognize objects, faces, and even human handwriting[7]. Many organizations, including Google, Amazon, Microsoft, and Toyota, use this library today. A large number of scholars and developers participate. It is simple to install on any operating system, including Windows, Ubuntu, and MacOS.
+OpenCV is a large open-source library for image processing, computer vision, and machine learning. Python, C++, Java, and other programming languages are supported by OpenCV. It can analyze images and videos to recognize objects, faces, and even human handwriting. **[7]** Many organizations, including Google, Amazon, Microsoft, and Toyota, use this library today. A large number of scholars and developers participate. It is simple to install on any operating system, including Windows, Ubuntu, and MacOS.
 
 # 2)	Related Works<br>
 
@@ -65,3 +65,10 @@ OpenCV is a large open-source library for image processing, computer vision, and
 
 
 # 3)	References<br>
+[1] About Python. (2021, November 9). Python.Org. Retrieved November 1, 2021, from https://www.python.org/about/<br>
+[2] What Is Python Used For? A Beginner’s Guide. (2021, September 22). Coursera. Retrieved November 1, 2021, from https://www.coursera.org/articles/what-is-python-used-for-a-beginners-guide-to-using-python <br>
+[3] YeeLight library. (2020, June 17). Yeelight. Retrieved November 2, 2021, from https://yeelight.readthedocs.io/en/latest/ <br>
+[4] Sharma, P. (2021, April 26). K Means Clustering Simplified in Python. Analytics Vidhya. Retrieved November 9, 2021, from https://www.analyticsvidhya.com/blog/2021/04/k-means-clustering-simplified-in-python/<br>
+[5] Real Python. (2021, January 8). K-Means Clustering in Python: A Practical Guide. Retrieved November 9, 2021, from https://realpython.com/k-means-clustering-python/<br>
+[6] Choudhury, A. (2021, May 29). 8 Python GUI Frameworks For Developers. Analytics India Magazine. Retrieved November 10, 2021, from https://analyticsindiamag.com/8-python-gui-frameworks-for-developers/<br>
+[7] Topcoder Opencv Library. (2021, April 2). Topcode. Retrieved November 10, 2021, from https://www.topcoder.com/thrive/articles/what-is-the-opencv-library-and-why-do-we-need-to-know-about-it<br>
