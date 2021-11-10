@@ -50,7 +50,13 @@ The YeeLight Python library is a small library that lets you control your YeeLig
 
 ## c)	K-Means<br>
 Clustering is a collection of methods for dividing data into groups, or clusters. Clusters are roughly described as collections of data objects that are more comparable to each other than to data objects from other clusters. Kmeans Algorithm is an Iterative algorithm that divides a group of n datasets into k subgroups /clusters based on the similarity and their mean distance from the centroid of that particular subgroup/ formed. In our project, we will use this python library to find the color intensities in the image we get from the video, and to convert them into a result by clustering.
+
 ## d)	PyQt5<br>
+PyQt is a GUI module that integrates the Qt C++ cross-platform framework to the Python language.  Qt is more than just a graphical user interface toolkit, which is why it includes abstractions for network sockets and threads, as well as Unicode, SQL, databases, SVG, OpenGL, XML, an operational web browser, a service system, and a large number of GUI widgets. Also Qt Designer tool can be used to create and develop an interface for Ambilight Media Player.
+
+## e)	OpenCV<br>
+OpenCV is a large open-source library for image processing, computer vision, and machine learning. Python, C++, Java, and other programming languages are supported by OpenCV. It can analyze images and videos to recognize objects, faces, and even human handwriting. Many organizations, including Google, Amazon, Microsoft, and Toyota, use this library today. A large number of scholars and developers participate. It is simple to install on any operating system, including Windows, Ubuntu, and MacOS.
+
 # 2)	Related Works<br>
 
 ## a)	Philips Ambilight<br>
