@@ -25,7 +25,7 @@ Oct 31, 2020, **version 1.0**
 - [Related Works](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#2related-works)
   * [Philips Ambilight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#aphilips-ambilight)
   * [Lightberry](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#blightberry)
-  * [Dream Color Backlight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#cdream-color-backlight)
+  * [Dream Screen Backlight](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#cdreamscreen-backlight)
 - [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review#3references)
 
 
@@ -60,8 +60,15 @@ OpenCV is a large open-source library for image processing, computer vision, and
 # 2)	Related Works<br>
 
 ## a)	Philips Ambilight<br>
+Rows of LED bulbs are integrated into the edges of a Philips Ambilight TV. Ambilight 2, 3, and 4 light up 2, 3, or 4 sides of the screen, correspondingly. The TV's lighting can be set up in a variety of ways. The LED lamps light up in the colors of the screens when the screen mode is selected. In music mode, the lighting changes to match the beat of the music.[8] The company applies this technology only to televisions. You have no choice but to buy the product. Thanks to our application, we will make a similar technology available on TV screens or monitors.
+
 ## b)	Lightberry<br>
-## c)	Dream Color Backlight<br>
+Lightberry is a plug-and-play RGB LED kit for Raspberry Pi that is simple to use. Everything you'll need (except the Rpi) is included in the box, and it's ready to use without the need for soldering. Lightberry can be used in a variety of ways, but it's most commonly placed behind the TV to create ambient light that adjusts to what's on screen.[9] Lightberry is compatible with any Raspberry Pi video (i.e. MKV files, video streams like youtube). <br>
+Lightberry can also be utilized with an external HDMI source (blu-ray player, game console, etc.) however this arrangement requires the purchase of a separate component – ​​an HDMI Converter. The downside of this technology is that you need to have a Raspberry Pi to use it. This is the problem in terms of the overall cost of the product. Even if you have the necessary products, there are stages such as software setup and plugin configuration, and it is observed that it is not a user-friendly system for people who are not very interested in technology. While we are creating our project, we aim to correct these aspects as well.
+
+## c)	DreamScreen Backlight<br>
+DreamScreen is a Smart TV Lighting Kit with LEDs that react to what you're seeing on your TV. DreamScreen enlarges your TV, softens the picture, and makes your favorite TV, Video Games, and Movies bigger and better. It adjusts to any size TV and works with any HDMI source. WS2812B, SK6812, and WS2813 digital RGB LED lights are presently supported by DreamScreen DIY.[10] The total number of LEDs is limited to 250. Each side may contain 45 people, with the top and bottom each having 80. Because this is a DoItYourself(DIY) product, the user must purchase the leds separately and perform the installation themselves. Although it is not widely used due to size and LED constraints, it has reached a point where it can be used as a temporary substitute. The high standards and labor redundancy stand out as drawbacks. Since the product is also presented as a kickstarter project, the support team and sales team are weak compared to other product providers.
+
 
 
 # 3)	References<br>
@@ -72,3 +79,6 @@ OpenCV is a large open-source library for image processing, computer vision, and
 [5] Real Python. (2021, January 8). K-Means Clustering in Python: A Practical Guide. Retrieved November 9, 2021, from https://realpython.com/k-means-clustering-python/<br><br>
 [6] Choudhury, A. (2021, May 29). 8 Python GUI Frameworks For Developers. Analytics India Magazine. Retrieved November 10, 2021, from https://analyticsindiamag.com/8-python-gui-frameworks-for-developers/<br><br>
 [7] Topcoder Opencv Library. (2021, April 2). Topcode. Retrieved November 10, 2021, from https://www.topcoder.com/thrive/articles/what-is-the-opencv-library-and-why-do-we-need-to-know-about-it<br><br>
+[8] Coolblue. (2021, September 21). This is the Philips Ambilight - Coolblue. Retrieved November 7, 2021, from https://www.coolblue.nl/en/advice/philips-ambilight.html#id-what-is-philips-ambilight
+[9] Lightberry. (2013, January 24). Lightberry. Retrieved November 8, 2021, from http://guide.lightberry.eu/
+[10] DreamScreen HD & 4K - Smart TV Backlighting. (2018, November 21). Kickstarter. Retrieved November 9, 2021, from https://www.kickstarter.com/projects/237916976/dreamscreen-hd-and-4k-led-backlighting-for-any-hdm/description
