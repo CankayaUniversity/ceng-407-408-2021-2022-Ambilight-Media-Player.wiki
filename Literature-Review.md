@@ -79,6 +79,6 @@ DreamScreen is a Smart TV Lighting Kit with LEDs that react to what you're seein
 [5] Real Python. (2021, January 8). K-Means Clustering in Python: A Practical Guide. Retrieved November 9, 2021, from https://realpython.com/k-means-clustering-python/<br><br>
 [6] Choudhury, A. (2021, May 29). 8 Python GUI Frameworks For Developers. Analytics India Magazine. Retrieved November 10, 2021, from https://analyticsindiamag.com/8-python-gui-frameworks-for-developers/<br><br>
 [7] Topcoder Opencv Library. (2021, April 2). Topcode. Retrieved November 10, 2021, from https://www.topcoder.com/thrive/articles/what-is-the-opencv-library-and-why-do-we-need-to-know-about-it<br><br>
-[8] Coolblue. (2021, September 21). This is the Philips Ambilight - Coolblue. Retrieved November 7, 2021, from https://www.coolblue.nl/en/advice/philips-ambilight.html#id-what-is-philips-ambilight
-[9] Lightberry. (2013, January 24). Lightberry. Retrieved November 8, 2021, from http://guide.lightberry.eu/
+[8] Coolblue. (2021, September 21). This is the Philips Ambilight - Coolblue. Retrieved November 7, 2021, from https://www.coolblue.nl/en/advice/philips-ambilight.html#id-what-is-philips-ambilight <br><br>
+[9] Lightberry. (2013, January 24). Lightberry. Retrieved November 8, 2021, from http://guide.lightberry.eu/ <br><br>
 [10] DreamScreen HD & 4K - Smart TV Backlighting. (2018, November 21). Kickstarter. Retrieved November 9, 2021, from https://www.kickstarter.com/projects/237916976/dreamscreen-hd-and-4k-led-backlighting-for-any-hdm/description
