@@ -16,3 +16,9 @@ This project aims to illuminate the environment by using the colors in these vid
 <p align="center">
   <img src="https://github.com/utkuy-ceng/srs-pictures/blob/main/Glossary.png">
 </p>
+
+# Overview of the Document
+This document contains three main topics.<br>
+•	The first topic gives information about the document, such as purpose of the document and the terms used in the article.<br>
+•	The second topic introduces the system. Features of the functions used, user classes and requirements for creating the Ambilight Media Player system.<br>
+•	The final title gives a detailed introduction to the requirements and explanations of the requirements in detail.
