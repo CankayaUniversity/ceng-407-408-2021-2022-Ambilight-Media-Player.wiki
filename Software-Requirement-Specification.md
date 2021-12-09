@@ -146,17 +146,21 @@ This system is built on the extremely up-to-date PyQt5. Which bulb to use is dec
 *   Since our software is open source code, it is only allowed to be installed from a trusted source.
 *   Bulbs and operating system must be connected to the internet via 2.4Ghz Wi-Fi.
 
-## **Dependencies and Assumptions**
+## Dependencies and Assumptions
 
 In this part, we have listed all of our system's dependencies and assumptions, along with brief explanations.
 
-#### **Environment Conditions:** The system will work properly while the operating system and hardware parts are smooth. The system may not work properly when there are weak internet connection, CPU shortage, unstable voltage etc. It is also assumed that the operating system is Linux.
+#### **Environment Conditions:** 
+The system will work properly while the operating system and hardware parts are smooth. The system may not work properly when there are weak internet connection, CPU shortage, unstable voltage etc. It is also assumed that the operating system is Linux.
 
-#### **Operating System:** The system will be supported by Windows and Linux. System must have 2.4GHz communication frequency via Wi-Fi. Python, Yeelight, K-Means, PyQt5, OpenCV libraries must be installed on the system via PIP Install Packages or via executable file, as stated earlier. Mobile application needs Android 4.4 iOS 8.0 for the products setup.
+#### **Operating System:** 
+The system will be supported by Windows and Linux. System must have 2.4GHz communication frequency via Wi-Fi. Python, Yeelight, K-Means, PyQt5, OpenCV libraries must be installed on the system via PIP Install Packages or via executable file, as stated earlier. Mobile application needs Android 4.4 iOS 8.0 for the products setup.
 
-#### **Hardware:** There are several hardware required for AMP to work properly. Our program is designed to work optimized with Xiaomi Yeelight 1s YLDP13YL. Since the working principles are the same, it is also compatible with Xiaomi Yeelight M2-E27 YLDP26YL and Xiaomi Yeelight W3 YLDP005. The socket for the bulbs should be E27, which is the standard socket type. Bulbholders should work between 100-240V. Bulbs must be able to operate over IEEE 802.11 s/g/n.
+#### **Hardware:** 
+There are several hardware required for AMP to work properly. Our program is designed to work optimized with Xiaomi Yeelight 1s YLDP13YL. Since the working principles are the same, it is also compatible with Xiaomi Yeelight M2-E27 YLDP26YL and Xiaomi Yeelight W3 YLDP005. The socket for the bulbs should be E27, which is the standard socket type. Bulbholders should work between 100-240V. Bulbs must be able to operate over IEEE 802.11 s/g/n.
 
-#### **Software:** In order for the program to be compiled, there must be a compiler that supports Python. The system has been tested on Visual Studio and Python IDEs. We assume compiler for necessary language is exists.
+#### **Software:** 
+In order for the program to be compiled, there must be a compiler that supports Python. The system has been tested on Visual Studio and Python IDEs. We assume compiler for necessary language is exists.
 
 ## Requirement Specification
 
