@@ -76,3 +76,10 @@ Screen is the actor on which the program runs and the video plays.
 Screen’s tasks are as follows:
 * Allows display of operating system and program.
 * It performs the physical communication between the user and the software.
+## Operating Environment
+In order to perform the relevant functions, the characteristics of the system should be as follows:
+* The operating system on which the program is installed must be Windows or Linux. The operating system must be connected to electricity.
+* The operating system on which the program will run must be connected to the Internet. 
+* Bulbs must be connected to the internet.
+* Bulbs and AMP must be on the same network.
+* Bulbs must be on.
