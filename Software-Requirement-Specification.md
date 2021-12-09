@@ -43,3 +43,30 @@ The product is supposed to be an open source, under the GNU general Public Licen
 **Mute/On Sound:** Allows user to completely mute or unmute the currently playing video.<br><br>
 **Volume Setting:** Allows user to increase or decrease the volume of the video being played.<br><br>
 **Activate Bulbs:** It must be activated in order for the defined lamps to reflect color simultaneously with the video.
+## User Classes and Characteristics
+In this section, actors of our project are listed. There are 3 different actors in our project. 
+### User
+User is the actor who is responsible for starting the program and getting the lamps ready for use. User's tasks are as follows:
+* Manually starts the Ambilight Media Player software.
+* Selects the media file to be played.
+* Makes lamps ready for use by making them available on the network via Ambilight Media Player.
+* Checks whether the lamps are working.
+* Runs the program.
+### Ambilight Media Player
+Ambilight Media Player is the actor that establishes the relationship between the user and the lighting system and ensures that the media file is processed and sent to the lamps. AMP’s tasks are as follows:
+* Makes the video playable on the interface after the media file is selected.
+* Performs the operations to play, pause, pause or rewind the video.
+* Finds and distinguishes the lamps on the network and records their IP addresses in the system.
+* By sending a pre-prepared fixed code to the lamps, makes them light up in a certain cycle and reports the result of the test.
+* While the video is playing, it records the color values on the screen in the background and processes these values and transmits them to the lamps correctly.
+
+### Smart Bulb
+Smart bulb is the actor that receives the color codes obtained from the video by AMP over the network and reflects the color of that code. Smart Bulb’s tasks are as follows:
+* Stays connected to the Network over Wi-Fi.
+* Simultaneously processes the color codes sent by the AMP and reflects it as light.
+
+### Screen
+Screen is the actor on which the program runs and the video plays.
+Screen’s tasks are as follows:
+* Allows display of operating system and program.
+* It performs the physical communication between the user and the software.
