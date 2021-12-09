@@ -15,6 +15,7 @@
     + [Smart Bulb](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#smart-bulb)
     + [Screen](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#screen)
   * [Operating Environment](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#operating-environment)
+  * [Constraints](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#constraints)
 # Introduction
 Ambilight is defined as the fluorescent technology on the rear edge of the television that can light up according to the colors on the screen. Ambilight televisions reflect the color of whatever is on the screen while watching a movie or playing a game on the TV in the evening. In Ambilight technology, the LED lights on the back of the television work in harmony with the screen. Whatever color is on the edges of the screen, the lights in that area are lit in the same color. Thus, the ambiance of the image you watch on television is strengthened and it is aimed to increase the pleasure you receive. These processes are realized thanks to the embedded system in televisions with Ambilight technology. It works simultaneously by reacting to color weights and transitions in certain areas of the screen. It works with the algorithm of capturing the image, processing and reflecting the color. The importance of coloring and visual beauty in today's living spaces is increasing day by day. We believe that its use will increase in the near future due to the need to keep up with the times and follow innovations closely. Our project will be designed with the aim of presenting the same process on monitors in a more accessible and less costly manner. In this part of the report, we explained our purpose, scope of our project, target audience characteristics, glossary and finally an overview of our SRS document.
 ## Purpose of This Document
@@ -82,3 +83,10 @@ In order to perform the relevant functions, the characteristics of the system sh
 * Bulbs must be connected to the internet.
 * Bulbs and AMP must be on the same network.
 * Bulbs must be on.
+
+## Constraints
+This system is built on the extremely up-to-date PyQt5. Which bulb to use is decided by specifying that data exchange or data transmission will provide efficient performance. There are some restrictions for the system to work properly. 
+* If no bulbs can be detected on the AMP, it will report this to the user as a warning.
+* If the selected media file is not suitable for playback, the user is warned.
+* Since our software is open source code, it is only allowed to be installed from a trusted source.
+* Bulbs and operating system must be connected to the internet via 2.4Ghz Wi-Fi.
