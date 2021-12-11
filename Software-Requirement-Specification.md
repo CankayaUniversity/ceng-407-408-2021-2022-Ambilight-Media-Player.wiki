@@ -29,14 +29,14 @@
         *   [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#softwareinterfaces)
         *   [Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#communicationinterfaces)
         *   [Wi-Fi](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#wi-fi)
-    * [Detailed Description of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#detailed-description-of-functional-requirements)
-        * [Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#use-case-diagram)
-        * [Use Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#use-cases)
-    * [Non-Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#non-functional-requirements)
-        * [Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#performance-requirements)
-        * [Safety Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#safety-requirements)
-        * [Security Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#security-requirements)
-        * [Software Quality Attributes](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#software-quality-attributes)
+    *   [Detailed Description of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#detailed-description-of-functional-requirements)
+        *   [Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#use-case-diagram)
+        *   [Use Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#use-cases)
+    *   [Non-Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#non-functional-requirements)
+        *   [Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#performance-requirements)
+        *   [Safety Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#safety-requirements)
+        *   [Security Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#security-requirements)
+        *   [Software Quality Attributes](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#software-quality-attributes)
 *   [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#references)
 
 # Introduction
@@ -53,7 +53,7 @@
 
 ## Glossary (Definitions, Acronyms, and Abbreviations)
 
-<table><tbody><tr><td><strong>TERM</strong></td><td><strong>DEFINITION</strong></td></tr><tr><td>Actor</td><td>An actor can be a user, or hardware that interacts with the system.</td></tr><tr><td>Windows</td><td>Windows is an operating system designed by Microsoft. The operating system is what allows user to use a computer.</td></tr><tr><td>Linux</td><td>Linux is a free, open-source operating system, released under the GNU General Public License (GPL).</td></tr><tr><td>Python</td><td>Python is a computer programming language often used to build websites and software, automate tasks, and conduct data analysis.</td></tr><tr><td>Yeelight / API</td><td>Yeelight Smart LED Bulb is an affordable color LED bulb that user can control.&nbsp;Yeelight Python library is a small library that lets user control bulbs over Wi-Fi.&nbsp;</td></tr><tr><td>K-Means</td><td>Kmeans is an Iterative algorithm that divides a group datasets into subgroups based on the similarity and their mean distance from the centroid of that particular subgroup.</td></tr><tr><td>PyQt5</td><td>PyQt is a GUI module that integrates the Qt C++ cross-platform framework to the Python language.</td></tr><tr><td>OpenCV</td><td>OpenCV is a large open-source library for image processing, computer vision, and machine learning.</td></tr><tr><td>Software Requirement Specification (SRS)</td><td>A document that provides comprehensive description of system’s functions, requirements, constraints, and conditions to be able to perform. This document is an SRS document.</td></tr></tbody></table>
+<table><tbody><tr><th><strong>TERM</strong></th><td><strong>DEFINITION</strong></td></tr><tr><th>Actor</th><td>An actor can be a user, or hardware that interacts with the system.</td></tr><tr><th>Windows</th><td>Windows is an operating system designed by Microsoft. The operating system is what allows user to use a computer.</td></tr><tr><th>Linux</th><td>Linux is a free, open-source operating system, released under the GNU General Public License (GPL).</td></tr><tr><th>Python</th><td>Python is a computer programming language often used to build websites and software, automate tasks, and conduct data analysis.</td></tr><tr><th>Yeelight / API</th><td>Yeelight Smart LED Bulb is an affordable color LED bulb that user can control.&nbsp;Yeelight Python library is a small library that lets user control bulbs over Wi-Fi.&nbsp;</td></tr><tr><th>K-Means</th><td>Kmeans is an Iterative algorithm that divides a group datasets into subgroups based on the similarity and their mean distance from the centroid of that particular subgroup.</td></tr><tr><th>PyQt5</th><td>PyQt is a GUI module that integrates the Qt C++ cross-platform framework to the Python language.</td></tr><tr><th>OpenCV</th><td>OpenCV is a large open-source library for image processing, computer vision, and machine learning.</td></tr><tr><th>Software Requirement Specification (SRS)</th><td>A document that provides comprehensive description of system’s functions, requirements, constraints, and conditions to be able to perform. This document is an SRS document.</td></tr></tbody></table>
 
 ## Overview of the Document
 
@@ -159,93 +159,130 @@ This system is built on the extremely up-to-date PyQt5. Which bulb to use is dec
 
 In this part, we have listed all of our system's dependencies and assumptions, along with brief explanations.
 
-#### **Environment Conditions:** 
+#### **Environment Conditions:**
+
 The system will work properly while the operating system and hardware parts are smooth. The system may not work properly when there are weak internet connection, CPU shortage, unstable voltage etc. It is also assumed that the operating system is Linux.
 
-#### **Operating System:** 
+#### **Operating System:**
+
 The system will be supported by Windows and Linux. System must have 2.4GHz communication frequency via Wi-Fi. Python, Yeelight, K-Means, PyQt5, OpenCV libraries must be installed on the system via PIP Install Packages or via executable file, as stated earlier. Mobile application needs Android 4.4 iOS 8.0 for the products setup.
 
-#### **Hardware:** 
+#### **Hardware:**
+
 There are several hardware required for AMP to work properly. Our program is designed to work optimized with Xiaomi Yeelight 1s YLDP13YL. Since the working principles are the same, it is also compatible with Xiaomi Yeelight M2-E27 YLDP26YL and Xiaomi Yeelight W3 YLDP005. The socket for the bulbs should be E27, which is the standard socket type. Bulbholders should work between 100-240V. Bulbs must be able to operate over IEEE 802.11 s/g/n.
 
-#### **Software:** 
+#### **Software:**
+
 In order for the program to be compiled, there must be a compiler that supports Python. The system has been tested on Visual Studio and Python IDEs. We assume compiler for necessary language is exists.
 
 ## Requirement Specification
 
 ## Interface Requirements
 
-   + #### User Interfaces
+#### User Interfaces
 
 The user interface language of our application will be English. It will be simple and easily understandable by users. In our application, there will be the part where the video will be played, the part where the functional keys will be found and a hidden part. Press the key to open the hidden section and the advanced settings tab will appear here. From the advanced settings tab, it will be possible to find, save, activate and test the lamps options. The user will be able to make changes on the video and hardware through this interface.
 
-   + #### Hardware Interfaces
+#### Hardware Interfaces
 
 The following table shows the hardware we use in our system. Explanations and visualizations have also been added.
 
 <table><tbody><tr><td><strong>Figure</strong></td><td><strong>Name</strong></td><td><strong>Definition &amp; Usage Purpose</strong></td></tr><tr><td><p>&nbsp;</p><figure class="image"><img src="https://user-images.githubusercontent.com/93338158/145458963-1f2931d3-7cc9-414b-939a-06d214e8c89d.jpg"></figure></td><td>Xiaomi Yeelight Smart Led Bulb 1s YLDP13YL</td><td>Smart light bulbs are LED light bulbs controllable using a smartphone, tablet, or smart home automation system. The bulbs will be used by AMP to reflect color codes coming through the network.</td></tr><tr><td><p>&nbsp;</p><figure class="image"><img src="https://user-images.githubusercontent.com/93338158/145459248-df39202b-abf8-40e5-b041-f2100c5ce4dd.jpg"></figure></td><td>E27 Bulb Holder</td><td>E27 is the most common type of Edison Screw base, It is often referred to as just ES. The number ’27’ refers to the diameter. This type of base is also compatible with Compact Fluorescent Globes and LED globes. E27 is a 240 Volt bulb as is a standard Bayonet B22.&nbsp;We will use it to power our light bulb.</td></tr><tr><td><p>&nbsp;</p><figure class="image"><img src="https://user-images.githubusercontent.com/93338158/145459266-0820cb04-c112-49fc-bd7d-e3ddec85ffd0.jpg"></figure></td><td>Linux Based Computer</td><td>A computer is an electronic device that manipulates information, or data. We will use the AMP software to process and send the data on the CPU.</td></tr></tbody></table>
 
-   * ### Software Interfaces
+### Software Interfaces
 
 We will develop our project as a product. We use Python 3.7.0 when preparing and running the AMP software. While developing the software, we develop it through Visual Studio and Python IDLE. For interface design, we aim to use the PyCharm IDE's Qt Designer tool. Uploading the necessary libraries to the system will be provided by PIP. Since this application is open source, it can be developed/modified during the project.
 
-   * ### Communication Interfaces
+### Communication Interfaces
 
 There is only one method that we used while communicating between our AMP and bulbs.
 
-   * ### Wi-Fi
+### Wi-Fi
 
 Using this technique, we inform bulbs when there is an data flow about color codes.
 
-
 ## Detailed Description of Functional Requirements
+
 In this part of the SRS, we stated functional requirements of the project.
+
 ### Use Case Diagram
+
 ![UseCaseDiagram](https://github.com/sunshinelif/srs-pictures/blob/main/newuse.jpg)
+
 ### Use Cases
-In below table, all use cases are explained briefly. Detailed explanation is given as subsections for each use case.
-![Descriptions](https://github.com/sunshinelif/srs-pictures/blob/main/usecase-description.jpg)
+
+In below table, all use cases are explained briefly. Detailed explanation is given as subsections for each use case.  
+
+<table><tbody><tr><th><strong>Use Case Title</strong></th><td><strong>Description</strong></td></tr><tr><th>Select Video</th><td>The video to be played is selected by the User.</td></tr><tr><th>Import Video</th><td>The selected video is added to the system for playback by AMP.</td></tr><tr><th>Discover Bulbs</th><td>The user assigns the AMP to find the smart bulbs in his/her environment.</td></tr><tr><th>Find &amp; Activate Bulbs on Network</th><td>AMP automatically finds the available smart bulbs in the network, saves them to the system and activates them.</td></tr><tr><th>Test Bulbs</th><td>The user tests the&nbsp;bulbs available in the system.</td></tr><tr><th>Play/Pause Video</th><td>Video can be started, paused and stopped by the user.</td></tr><tr><th>Split screen frames, decode and send</th><td>The colors of the video on the screen are decoded by AMP and transferred to the&nbsp;bulbs.</td></tr><tr><th>Ambient Lightning</th><td>The environment is illuminated according to the video colors.</td></tr><tr><th>Display Video</th><td>The video plays on the screen</td></tr></tbody></table>
+
 ### Scenario 1: Select Video
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase1.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>1</td></tr><tr><th>Use Case Name</th><td>Select Video</td></tr><tr><th>Summary</th><td>The video to be played is selected by the User.</td></tr><tr><th>Actor</th><td>User, AMP</td></tr><tr><th>Precondition</th><td><ul><li>AMP must be running on the operating system.</li><li>K-Lite Codec Pack must be installed on the operating system.</li><li>The file must be in video format.</li></ul></td></tr><tr><th>Scenario</th><td><ol><li>The user starts the program.</li><li>Selects the video you want to play from the drop-down menu and activates the upload button.</li></ol></td></tr><tr><th>Exceptional Situations &amp; Alternative Flows</th><td><ol><li>Application may not&nbsp;work.<ul><li>Restart the application.</li></ul></li></ol><p>&nbsp;</p></td></tr><tr><th>Postcondition</th><td>1. AMP takes the video in its import queue.</td></tr></tbody></table>
+
 ### Scenario 2: Import Video
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase2.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>2</td></tr><tr><th>Use Case Name</th><td>Import Video</td></tr><tr><th>Summary</th><td>The selected video is added to the system for playback by AMP.</td></tr><tr><th>Actor</th><td>User, AMP</td></tr><tr><th>Trigger</th><td>Video is selected by user</td></tr><tr><th>Precondition</th><td><ul><li>AMP must be running on the operating system.</li><li>The video must have been selected by the user.</li><li>The video must be in a supportable format.</li></ul></td></tr><tr><th>Scenario</th><td><ol><li>The video selected by the user is queued.</li><li>If the selected video is in the correct format, it will be added to the video player inside the AMP software.</li></ol></td></tr><tr><th>Exceptional Situations &amp; Alternative Flows</th><td><ol><li>Video may not open.<ul><li>Upload a video in the correct format</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. AMP makes the video ready for playback and displays it on the screen.</td></tr></tbody></table>
+
 ### Scenario 3: Discover Bulbs
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase3.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>3</td></tr><tr><th>Use Case Name</th><td>Discover Bulbs</td></tr><tr><th>Summary</th><td>The user assigns the AMP to find the smart bulbs in his/her environment.</td></tr><tr><th>Actor</th><td>User, AMP</td></tr><tr><th>Trigger</th><td>The user directs the AMP to find&nbsp;bulbs on the network.</td></tr><tr><th>Precondition</th><td><ul><li>Smart bulbs must be identified on the network.</li><li>Bulbs must be connected to electricity and Wi-Fi.</li></ul></td></tr><tr><th>Scenario</th><td><ol><li>The user activates the Discover Bulbs button.</li><li>The AMP detects&nbsp;bulbs on the network via the Yeelight API.</li><li>The bulbs found on the network are registered in the program.</li></ol></td></tr><tr><th><p>Exceptional Situations &amp;</p><p>Alternative Flows</p></th><td><ol><li>No light bulbs may be found on the network.<ul><li>Wi-Fi connection should be checked.</li><li>It should be checked whether the devices are defined in the network.</li><li>Network connection can be refreshed.</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. Light bulbs in the network will be found by AMP.</td></tr></tbody></table>
+
 ### Scenario 4: Find & Activate Bulbs on Network
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase4.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>4</td></tr><tr><th>Use Case Name</th><td>Find &amp; Activate Bulbs on Network</td></tr><tr><th>Summary</th><td>AMP automatically finds the available smart bulbs in the network, saves them to the system and activates them.</td></tr><tr><th>Actor</th><td>AMP</td></tr><tr><th>Trigger</th><td>The Discover Bulbs button is activated by the user.</td></tr><tr><th>Precondition</th><td><ul><li>Smart bulbs must be identified on the network.</li><li>Bulbs must be connected to electricity and Wi-Fi.</li><li>The operating system must be connected to the network.</li></ul></td></tr><tr><th>Scenario</th><td><ol><li>When the button is activated, Xiaomi devices on the network are found via Yeelight API, smart bulbs are listed.</li><li>The listed bulbs are registered to the system in a certain order.</li><li>The bulbs whose registration process is completed become active.</li></ol></td></tr><tr><th><p>Exceptional Situations &amp;</p><p>Alternative Flows</p></th><td><ol><li>No light bulbs may be found on the network.<ul><li>Wi-Fi connection should be checked.</li><li>It should be checked whether the devices are defined in the network.</li><li>Network connection can be refreshed.</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. Light bulbs in the network are registered in the program and activated.</td></tr></tbody></table>
+
 ### Scenario 5: Test Bulbs
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase5.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>5</td></tr><tr><th>Use Case Name</th><td>Test Bulbs</td></tr><tr><th>Summary</th><td>The user tests the&nbsp;bulbs available in the system.</td></tr><tr><th>Actor</th><td>User, AMP, Smart Bulbs</td></tr><tr><th>Trigger</th><td>The Test Bulbs button has been activated.</td></tr><tr><th>Precondition</th><td><ul><li>Bulbs must be defined and saved in the program.</li><li>Bulbs should be on.</li><li>Bulbs must be connected to Wi-Fi.</li></ul></td></tr><tr><th>Scenario</th><td><ol><li>The user activates the Test Bulbs button.</li><li>Cycle values that were previously prepared and embedded in the system are sent to the&nbsp;bulbs by the AMP.</li><li>The bulbs reflect the color codes they receive.</li></ol></td></tr><tr><th>Exceptional Situations &amp; Alternative Flows</th><td><ol><li>Bulbs may not reflect color codes.<ul><li>It is checked whether the&nbsp;bulbs are defined and active.</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. The bulbs reflect the color cycle sent.</td></tr></tbody></table>
+
 ### Scenario 6: Play/Pause Video
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase6.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>6</td></tr><tr><th>Use Case Name</th><td>Play/Pause Video</td></tr><tr><th>Summary</th><td>Video can be started, paused and stopped by the user.</td></tr><tr><th>Actor</th><td>User, AMP, Screen, Smart Bulbs</td></tr><tr><th>Trigger</th><td>The functional buttons of the AMP are activated.</td></tr><tr><th>Precondition</th><td><ul><li>The video must be selected.</li><li>Bulbs must be identified.</li><li>Light bulbs and Wi-Fi connections must be active.</li></ul></td></tr><tr><th>Scenario</th><td><ol><li>The selected video starts playing by the user.</li><li>The selected video can be paused by the user.</li><li>The selected video can be stopped by the user.</li></ol></td></tr><tr><th>Exceptional Situations &amp; Alternative Flows</th><td><ol><li>The video may not start playing.<ul><li>It should be checked that the file in the correct format is selected.</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. The video starts playing on the screen.</td></tr></tbody></table>
+
 ### Scenario 7: Split screen frames, decode and send
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase7.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>7</td></tr><tr><th>Use Case Name</th><td>Split screen frames, decode and send</td></tr><tr><th>Summary</th><td>The colors of the video on the screen are decoded by AMP and transferred to the&nbsp;bulbs.</td></tr><tr><th>Actor</th><td>AMP, Smart Bulbs, Screen</td></tr><tr><th>Trigger</th><td>The video has started playing.</td></tr><tr><th>Precondition</th><td><ul><li>The video must be selected.</li><li>Bulbs must be identified.</li><li>Light bulbs and Wi-Fi connections must be active.</li></ul></td></tr><tr><th>Scenario</th><td><ol><li>The video playing on the screen is decoded by AMP in the background.</li><li>The screen is divided into equal parts as much as the number of&nbsp;bulbs and the weighted colors are listed.</li><li>The codes of the listed colors are sent to the&nbsp;bulbs.</li></ol></td></tr><tr><th><p>Exceptional Situations &amp;</p><p>Alternative Flows</p></th><td><ol><li>Color codes may not go to bulbs.<ul><li>It is checked whether the&nbsp;bulbs are defined and active.</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. The bulbs receive the color codes of the video that appears on the screen.</td></tr></tbody></table>
+
 ### Scenario 8: Ambient Lightning
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase8.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>8</td></tr><tr><th>Use Case Name</th><td>Ambient Lightning</td></tr><tr><th>Summary</th><td>The environment is illuminated according to the video colors.</td></tr><tr><th>Actor</th><td>AMP, Smart Bulbs, Screen</td></tr><tr><th>Trigger</th><td>Decoding and sending the color codes to the&nbsp;bulbs while the video is playing</td></tr><tr><th>Precondition</th><td><ul><li>The video must be selected.</li><li>Bulbs must be identified.</li><li>Light bulbs and Wi-Fi connections must be active.</li><li>Video must be playing.</li></ul></td></tr><tr><th>Scenario</th><td>1. The bulbs analyze the codes that come to them and emit the right color led light.</td></tr><tr><th><p>Exceptional Situations &amp;</p><p>Alternative Flows</p></th><td><ol><li>Bulbs may not reflect color codes.<ul><li>It is checked whether the&nbsp;bulbs are defined and active.</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. The bulbs illuminate the environment simultaneously with the image on the screen in line with the color codes they receive.</td></tr></tbody></table>
+
 ### Scenario 9: Display Video
-![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase9.jpg)
+
+<table><tbody><tr><th>Use Case Number</th><td>9</td></tr><tr><th>Use Case Name</th><td>Display Video</td></tr><tr><th>Summary</th><td>The video plays on the screen</td></tr><tr><th>Actor</th><td>User, AMP, Screen</td></tr><tr><th>Trigger</th><td>The video starts playing by the user.</td></tr><tr><th>Precondition</th><td><ul><li>The video must be uploaded to the system by the user.</li></ul></td></tr><tr><th>Scenario</th><td>1. When the user presses the play button, the video starts playing.</td></tr><tr><th><p>Exceptional Situations &amp;</p><p>Alternative Flows</p></th><td><ol><li>The video may not start playing.<ul><li>It should be checked that the correct format video is selected.</li></ul></li></ol></td></tr><tr><th>Postcondition</th><td>1. The video starts playing on the screen.</td></tr></tbody></table>
 
 ## Non-Functional Requirements
+
 In this part of the report, we stated non-functional requirements of the project.
+
 ### Performance Requirements
-![](https://github.com/sunshinelif/srs-pictures/blob/main/performance-req.jpg)
+
+<table><tbody><tr><th><strong>Performance Requirements</strong></th><td><strong>Description</strong></td></tr><tr><th>Response Time</th><td>From the moment the video starts, there should be a delay of at most 1 second between the bulbs reflecting the colors. 1 second is a suitable time as there will be the phases of instantly buffering the screen, decoding the codes, sending it to the&nbsp;bulbs and finally getting a reaction from the &nbsp;bulbs. More than that will cause visual disturbance.</td></tr><tr><th>Error Handling</th><td>In case of an unexpected error, the software manufacturer should be contacted. Software support should be provided on an ongoing basis.</td></tr><tr><th>Scalability</th><td>AMP is controlled by the user through the operating system. The program will run stably unless an extra video is uploaded by the user while the program is running. This situation is blocked by the system.</td></tr><tr><th>Application requirements</th><td>The operating system where the program will run must have 100MB of free space. CPU speed or RAM of device is not a crucial concern.</td></tr></tbody></table>
+
 ### Safety Requirements
-![](https://github.com/sunshinelif/srs-pictures/blob/main/safety-reg.jpg)
+
+<table><tbody><tr><th><strong>Safety Requirements</strong></th><td><strong>Description</strong></td></tr><tr><th>Installation Error</th><td>A properly working operating system must be present for installation.</td></tr><tr><th>Compilation Error</th><td>Compilation errors should be reported to the system.</td></tr><tr><th>Error Feedback</th><td>Error feedbacks should be reported to the developers through the system.</td></tr><tr><th>Network Protection</th><td>The network should be protected with an up-to-date password and there should be no leaks.</td></tr></tbody></table>
+
 ### Security Requirements
-![](https://github.com/sunshinelif/srs-pictures/blob/main/security-req.jpg)
+
+<table><tbody><tr><th><strong>Security Requirements</strong></th><td><strong>Description</strong></td></tr><tr><th>Wi-fi Connection</th><td>The data on the AMP is regularly transferred to the bulbs via Wi-Fi. The Wi-Fi password must be protected to prevent leaks. The network password for the light bulb and computer must be set by the user and kept up to date.</td></tr><tr><th>Application Protection</th><td>Network and device information on the application is protected so that it cannot be exported. In case of any leakage, the user is responsible for what will happen.</td></tr></tbody></table>
+
 ### Software Quality Attributes
-![](https://github.com/sunshinelif/srs-pictures/blob/main/quality%20att.jpg)
+
+<table><tbody><tr><th><strong>Software Quality Attributes</strong></th><td><strong>Definition</strong></td></tr><tr><th>Reliability</th><td>Under normal conditions, the program should run stably.</td></tr><tr><th>Portability</th><td><p>AMP software should work on Linux and</p><p>Windows.</p></td></tr><tr><th>Correctness</th><td>The system should transmit color codes at a uniform rate and without delay.</td></tr><tr><th>Learnability</th><td><p>System shall be easy to understand and simple</p><p>to use for ordinary customers.</p></td></tr><tr><th>Maintainability</th><td>In case of any error, the system should compile itself and reach the solution.</td></tr><tr><th>Extensibility</th><td>The system should be in an expandable state with new functions to be added..</td></tr><tr><th>Testability</th><td>The system should work without errors and all cases where an error may occur should be testable.</td></tr><tr><th>Efficiency</th><td>The system should be able to run smoothly in relation to the CPU and Wi-Fi connection quality.</td></tr><tr><th>Usability</th><td>The product should be easily usable and discoverable by users.</td></tr><tr><th>Administrability</th><td>The connection information of the bulbs should also be entered into the system manually.</td></tr></tbody></table>
 
 # References
-[1] Choudhury, A. (2021, May 29). 8 Python GUI Frameworks For Developers. Analytics India Magazine. Retrieved November 10, 2021, from https://analyticsindiamag.com/8-python-gui-frameworks-for-developers/ <br><br>
 
-[2] Topcoder Opencv Library. (2021, April 2). Topcode. Retrieved November 10, 2021, from https://www.topcoder.com/thrive/articles/what-is-the-opencv-library-and-why-do-we-need-to-know-about-it <br><br>
+\[1\] Choudhury, A. (2021, May 29). 8 Python GUI Frameworks For Developers. Analytics India Magazine. Retrieved November 10, 2021, from https://analyticsindiamag.com/8-python-gui-frameworks-for-developers/ 
 
-[3] YeeLight library. (2020, June 17). Yeelight. Retrieved November 2, 2021, from https://yeelight.readthedocs.io/en/latest/ <br><br>
+\[2\] Topcoder Opencv Library. (2021, April 2). Topcode. Retrieved November 10, 2021, from https://www.topcoder.com/thrive/articles/what-is-the-opencv-library-and-why-do-we-need-to-know-about-it 
 
-[4] Yeelight Smart LED Light Panels [Preorder]. (2021, December 9). Yeelight Shop. Retrieved December 9, 2021, from https://us.yeelight.com/shop/yeelight-smart-led-light-panels/ <br><br>
+\[3\] YeeLight library. (2020, June 17). Yeelight. Retrieved November 2, 2021, from https://yeelight.readthedocs.io/en/latest/ 
 
-[5] Need An Extra Hand? Maybe Smart Light Bulbs In Your Home Can Help. (2021, September 16). Lifewire. Retrieved December 9, 2021, from https://www.lifewire.com/smart-light-bulbs-4149561 <br><br>
+\[4\] Yeelight Smart LED Light Panels \[Preorder\]. (2021, December 9). Yeelight Shop. Retrieved December 9, 2021, from https://us.yeelight.com/shop/yeelight-smart-led-light-panels/ 
 
-[6] Edison Light Globes Pty Ltd. (2019, November 18). What is an E27 Lamp holder? •. Retrieved December 9, 2021, from https://edisonlightglobes.com/Shop/ufaqs/what-is-an-e27-lamp-holder/?ph=3b6aeddee4ef1be3abbba355 <br><br>
+\[5\] Need An Extra Hand? Maybe Smart Light Bulbs In Your Home Can Help. (2021, September 16). Lifewire. Retrieved December 9, 2021, from https://www.lifewire.com/smart-light-bulbs-4149561 
 
-[7] Computer Basics: What is a Computer? (n.d.). GCFGlobal.Org. Retrieved December 10, 2021, from https://edu.gcfglobal.org/en/computerbasics/what-is-a-computer/1/ <br><br>
+\[6\] Edison Light Globes Pty Ltd. (2019, November 18). What is an E27 Lamp holder? •. Retrieved December 9, 2021, from https://edisonlightglobes.com/Shop/ufaqs/what-is-an-e27-lamp-holder/?ph=3b6aeddee4ef1be3abbba355 
+
+\[7\] Computer Basics: What is a Computer? (n.d.). GCFGlobal.Org. Retrieved December 10, 2021, from https://edu.gcfglobal.org/en/computerbasics/what-is-a-computer/1/
