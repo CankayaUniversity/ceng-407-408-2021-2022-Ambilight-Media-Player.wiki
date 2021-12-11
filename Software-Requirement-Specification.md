@@ -187,3 +187,56 @@ There is only one method that we used while communicating between our AMP and bu
    * ### Wi-Fi
 
 Using this technique, we inform bulbs when there is an data flow about color codes.
+
+
+## Detailed Description of Functional Requirements
+In this part of the SRS, we stated functional requirements of the project.
+### Use Case Diagram
+![UseCaseDiagram](https://github.com/sunshinelif/srs-pictures/blob/main/usecase.jpg)
+### Use Cases
+In below table, all use cases are explained briefly. Detailed explanation is given as subsections for each use case.
+![Descriptions](https://github.com/sunshinelif/srs-pictures/blob/main/usecase-description.jpg)
+### Scenario 1: Select Video
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase1.jpg)
+### Scenario 2: Import Video
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase2.jpg)
+### Scenario 3: Discover Bulbs
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase3.jpg)
+### Scenario 4: Find & Activate Bulbs on Network
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase4.jpg)
+### Scenario 5: Test Bulbs
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase5.jpg)
+### Scenario 6: Play/Pause Video
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase6.jpg)
+### Scenario 7: Split screen frames, decode and send
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase7.jpg)
+### Scenario 8: Ambient Lightning
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase8.jpg)
+### Scenario 9: Display Video
+![](https://github.com/sunshinelif/srs-pictures/blob/main/usecase9.jpg)
+
+## Non-Functional Requirements
+In this part of the report, we stated non-functional requirements of the project.
+### Performance Requirements
+![](https://github.com/sunshinelif/srs-pictures/blob/main/performance-req.jpg)
+### Safety Requirements
+![](https://github.com/sunshinelif/srs-pictures/blob/main/safety-reg.jpg)
+### Security Requirements
+![](https://github.com/sunshinelif/srs-pictures/blob/main/security-req.jpg)
+### Software Quality Attributes
+![](https://github.com/sunshinelif/srs-pictures/blob/main/quality%20att.jpg)
+
+# References
+[1] Choudhury, A. (2021, May 29). 8 Python GUI Frameworks For Developers. Analytics India Magazine. Retrieved November 10, 2021, from https://analyticsindiamag.com/8-python-gui-frameworks-for-developers/ <br><br>
+
+[2] Topcoder Opencv Library. (2021, April 2). Topcode. Retrieved November 10, 2021, from https://www.topcoder.com/thrive/articles/what-is-the-opencv-library-and-why-do-we-need-to-know-about-it <br><br>
+
+[3] YeeLight library. (2020, June 17). Yeelight. Retrieved November 2, 2021, from https://yeelight.readthedocs.io/en/latest/ <br><br>
+
+[4] Yeelight Smart LED Light Panels [Preorder]. (2021, December 9). Yeelight Shop. Retrieved December 9, 2021, from https://us.yeelight.com/shop/yeelight-smart-led-light-panels/ <br><br>
+
+[5] Need An Extra Hand? Maybe Smart Light Bulbs In Your Home Can Help. (2021, September 16). Lifewire. Retrieved December 9, 2021, from https://www.lifewire.com/smart-light-bulbs-4149561 <br><br>
+
+[6] Edison Light Globes Pty Ltd. (2019, November 18). What is an E27 Lamp holder? •. Retrieved December 9, 2021, from https://edisonlightglobes.com/Shop/ufaqs/what-is-an-e27-lamp-holder/?ph=3b6aeddee4ef1be3abbba355 <br><br>
+
+[7] Computer Basics: What is a Computer? (n.d.). GCFGlobal.Org. Retrieved December 10, 2021, from https://edu.gcfglobal.org/en/computerbasics/what-is-a-computer/1/ <br><br>
