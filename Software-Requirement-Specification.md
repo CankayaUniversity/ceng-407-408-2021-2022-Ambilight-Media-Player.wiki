@@ -201,7 +201,7 @@ Using this technique, we inform bulbs when there is an data flow about color cod
 ## Detailed Description of Functional Requirements
 In this part of the SRS, we stated functional requirements of the project.
 ### Use Case Diagram
-![UseCaseDiagram](https://github.com/sunshinelif/srs-pictures/blob/main/usecase.jpg)
+![UseCaseDiagram](https://github.com/sunshinelif/srs-pictures/blob/main/newuse.jpg)
 ### Use Cases
 In below table, all use cases are explained briefly. Detailed explanation is given as subsections for each use case.
 ![Descriptions](https://github.com/sunshinelif/srs-pictures/blob/main/usecase-description.jpg)
