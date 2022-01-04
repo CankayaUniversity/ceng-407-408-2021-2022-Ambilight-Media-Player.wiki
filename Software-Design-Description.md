@@ -47,105 +47,50 @@ The following functionalities are included in our project:
 ## Glossary (Definitions, Acronyms, and Abbreviations)
 
 <table>
-    <tbody>
-        <tr>
-            <td>
-                <table>
-                    <tbody>
-                        <tr>
-                            <td>
-                                <strong>TERM</strong>
-                            </td>
-                            <td>
-                                <strong>DEFINITION</strong>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                Ambilight
-                            </td>
-                            <td>
-                                The TV&apos;s edges have lamps that light up the wall in the same colors as the screen. This makes the screen appear larger while also making watching TV in the dark less straining on the eyes.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                UML Diagram
-                            </td>
-                            <td>
-                                It is a modeling language that is used in software engineering to visualize the structure of a system.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                SDD
-                            </td>
-                            <td>
-                                It is the document that explains the software project&apos;s design.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                Python
-                            </td>
-                            <td>
-                                Python is a computer programming language often used to build websites and software, automate tasks, and conduct data analysis.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                Yeelight / API
-                            </td>
-                            <td>
-                                Yeelight Smart LED Bulb is an affordable color LED bulb that user can control. Yeelight Python library is a small library that lets user control bulbs over Wi-Fi.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                K-Means
-                            </td>
-                            <td>
-                                K-means is an Iterative algorithm that divides a group datasets into subgroups based on the similarity and their mean distance from the centroid of that particular subgroup.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                Scrum
-                            </td>
-                            <td>
-                                Scrum is a software engineering application development method.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                Sprint
-                            </td>
-                            <td>
-                                A sprint is a timed period during which a scrum team works to complete a specific amount of work.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                Management of Risk
-                            </td>
-                            <td>
-                                During the construction phase of a project, it is a way of classifying, evaluating, and managing dangers to the project.
-                                &nbsp;
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </td>
-            <td><br></td>
-        </tr>
-        <tr>
-            <td><br></td>
-            <td>
-                <br>
-            </td>
-        </tr>
-    </tbody>
+	<tbody>
+		<tr>
+			<th><span style="font-weight: 400;">TERM</span></th>
+			<td>DEFINITION</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">Ambilight</span></th>
+			<td>The TV&#39;s edges have lamps that light up the wall in the same colors as the screen. This makes the screen appear larger while also making watching TV in the dark less straining on the eyes.</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">SDD</span></th>
+			<td>It is the document that explains the software project&#39;s design.</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">UML Diagram</span></th>
+			<td>It is a modeling language that is used in software engineering to visualize the structure of a system.</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">Python</span></th>
+			<td>Python is a computer programming language often used to build websites and software, automate tasks, and conduct data analysis.</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">Yeelight / API</span></th>
+			<td>Yeelight Smart LED Bulb is an affordable color LED bulb that user can control.&nbsp;Yeelight Python library is a small library that lets user control bulbs over Wi-Fi.&nbsp;</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">K-Means</span></th>
+			<td>Kmeans is an Iterative algorithm that divides a group datasets into subgroups based on the similarity and their mean distance from the centroid of that particular subgroup.</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">Scrum</span></th>
+			<td>Scrum is a software engineering application development method.</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">Sprint</span></th>
+			<td>A sprint is a timed period during which a scrum team works to complete a specific amount of work.</td>
+		</tr>
+		<tr>
+			<th><span style="font-weight: 400;">Management of Risk</span></th>
+			<td>During the construction phase of a project, it is a way of classifying, evaluating, and managing dangers to the project.</td>
+		</tr>
+	</tbody>
 </table>
+
 
 ## Overview of the Document
 
