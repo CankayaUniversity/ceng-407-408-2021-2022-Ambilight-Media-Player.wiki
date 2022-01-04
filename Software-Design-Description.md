@@ -1,6 +1,27 @@
 # Software Design Description (SRS)
 
 ## Table of Contents
+*   [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#introduction)
+    *   [Purpose of This Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#purpose-of-this-document)
+    *   [Scope of the Project](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#scope-of-the-project)
+    *   [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#glossary-definitions-acronyms-and-abbreviations)
+    *   [Overview of the Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+*   [System Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#introduction)
+    *   [Architectural Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#purpose-of-this-document)
+    *   [Problem Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#scope-of-the-project)
+    *   [Technologies Used](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#glossary-definitions-acronyms-and-abbreviations)
+    *   [Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+    *   [Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+    *   [Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+*   [User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#introduction)
+    *   [Main Menu](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+    *   [Video-Play Menu](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+    *   [Bulb Connection Toggle Menu](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+*   [Use Case Realization](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#introduction)
+    *   [Brief Description of Figure](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+        *   [Graphical User Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+        *   [Sound Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#overview-of-the-document)
+*   [Environment](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#introduction)
 
 
 # Introduction
@@ -127,7 +148,7 @@ The following functionalities are included in our project:
 
 ## Overview of the Document
 
-*   The SDD is divided into partitions, and the contents of each partition are listed below. Part 2 is the architectural design section, which describes the diagrams that comprise the system and architectural design of the project stages, displays design features, and explains the diagrams that comprise the system's exceptions and conditions. The schemas of the usage scenarios and the contents of the schemas in the SRS document are presented in the third part. The technical aspects of scenario environmental design, the construction stages of that design, and how objects are manufactured and deployed when utilized in environmental design are all covered in part 4. The document's references are listed in part 5.
+*   The SDD is divided into partitions, and the contents of each partition are listed below. Part 2 is the systemdesign section, which describes the diagrams that comprise the system and architectural design of the project stages, displays design features, and explains the diagrams that comprise the system's exceptions and conditions. The third part User Interface Design. Part 4 is Use Case Realization. In this section, the block diagram of the system is drawn and briefly explained. The last part is about the Environment. 
 
 # System Design
 *   This system design section includes the Architectural Design of the system, the definition of the problem, which technologies are used, User Interface Design, and Hardware Design. Also, it contains various diagrams such as Sequence Diagram, Activity Diagram, Data Flow Diagram, Class Diagram.
@@ -169,3 +190,28 @@ Figure-3 below shows the main menu of AMP. <br><br>
 In order to run any feature of AMP, the user must first select a video. For this reason, a video that is already in the system should be selected by using the open video button. When one of these options is selected, a video will appear on the screen to be played.
 
 ## Video-Play Menu
+Figure-4 below shows the playing video of AMP.<br>
+![VideoPlay](https://github.com/utkuy-ceng/srs-pictures/blob/main/PlayVideo.png)
+<br>
+After the video starts to play, the threads can be automatically searched on the network and discovered on the network thanks to the Yeelight API library. Or manually, IP addresses can be entered and activated automatically.
+
+## Bulb Connection Toggle Menu
+Figure-5 below shows the hidden connection settings menu of AMP.<br>
+![ToggleMenu](https://github.com/utkuy-ceng/srs-pictures/blob/main/HiddenMenu.png)
+<br>
+The user can open the lamp connection settings menu, which is turned off, using the red button. You can adjust the sound settings from the button shown in green. He can activate whichever lamps he wants from the part shown in blue. It can enter the IP addresses of the lamps manually or automatically from the section shown in purple. After recording them, he can enjoy the environment by starting the video.
+
+# Use Case Realization
+## Brief Description of Figure
+![ProgramMap](https://github.com/utkuy-ceng/srs-pictures/blob/main/Sitemap_Template_50.jpg)<br><br>
+The components of the AMP Project are shown above in Figure 6. All designed systems of the program are shown in the block diagram in the figure. The subsystems of the system are divided into two subcomponents.
+
+### Graphical User Interface
+ 
+The GUI design explains the relationship between the actors and the system. There are four subsystems in this design: Main Menu, Connection Settings Menu, Test Selected Lamps and Save Settings. The Main Menu is a start page. The Settings Menu contains options for the IP adresses and activate buttons of bulbs, you can change and show the settings by clicking red button shown in Figure-5. Test Selected Lamps will send random color query to bulbs and they will reflect these colors. Save settings button will save the datas of bulbs and users so next time they will not be needed again.
+
+### Sound Design
+Sound design can be evaluated in two different classes. As Video Sound and Notification Sound. Video Sounds are sounds that vary depending on the video being played. Notification Sounds are the response sounds of the program when a certain action is taken from the program.
+
+# Environment
+# References
