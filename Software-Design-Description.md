@@ -155,7 +155,7 @@ All of the hardware products we use in our system are listed below:
 
 ## Class Diagram
 Figure-1 below shows the class diagram of AMP.
-![Class Diagram](https://github.com/utkuy-ceng/srs-pictures/blob/main/ALPlayerv0.2.jpg)
+![Class Diagram](https://github.com/utkuy-ceng/srs-pictures/blob/main/ALPlayerv0.3.jpg)
 
 ## Sequence Diagram
 
