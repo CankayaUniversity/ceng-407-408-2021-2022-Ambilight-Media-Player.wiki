@@ -133,8 +133,8 @@ The following functionalities are included in our project:
 *   This system design section includes the Architectural Design of the system, the definition of the problem, which technologies are used, User Interface Design, and Hardware Design. Also, it contains various diagrams such as Sequence Diagram, Activity Diagram, Data Flow Diagram, Class Diagram.
 
 ## Architectural Design
-*   In this section, we described the problem description, technologies used and diagrams of our architectural design. AMP system will include 3 main tasks. Figure-1 below shows the architectural design of AMP.
-![Architectural Design](https://github.com/utkuy-ceng/srs-pictures/blob/main/Critical-to-quality%20tree%20(1)%20(1).png)
+*   In this section, we described the problem description, technologies used and diagrams of our architectural design. AMP system will include 3 main tasks. Figure-1 below shows the architectural design of AMP.<br>
+![Architectural Design](https://github.com/utkuy-ceng/srs-pictures/blob/main/Critical-to-quality_tree_1_35.png)
 
 ## Problem Description
 *   Eye strain occurs when people spend watching something on the television or computer daily, and these cause various discomforts.
@@ -154,7 +154,8 @@ All of the hardware products we use in our system are listed below:
 ## Activity Diagram
 
 ## Class Diagram
-Figure-1 below shows the class diagram of AMP.
+Figure-2 below shows the class diagram of AMP. <br>
+
 ![Class Diagram](https://github.com/utkuy-ceng/srs-pictures/blob/main/ALPlayerv0.3.jpg)
 
 ## Sequence Diagram
@@ -162,7 +163,9 @@ Figure-1 below shows the class diagram of AMP.
 # User Interface Design
 In this section, we'll describe our designs for various use cases and what features each UI screen includes.
 ## Main Menu
-https://github.com/utkuy-ceng/srs-pictures/blob/main/MediaPlayerFirstTry.png
+Figure-3 below shows the main menu of AMP. <br><br>
+![Main Menu](https://github.com/utkuy-ceng/srs-pictures/blob/main/MediaPlayerFirstTry.png)
+<br>
 In order to run any feature of AMP, the user must first select a video. For this reason, a video that is already in the system should be selected by using the open video button. When one of these options is selected, a video will appear on the screen to be played.
 
 ## Video-Play Menu
