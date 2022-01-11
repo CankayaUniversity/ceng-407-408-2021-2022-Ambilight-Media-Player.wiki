@@ -456,6 +456,8 @@ All of the hardware products we use in our system are listed below:
 * Hotspot providing 2.4Ghz internet access
 
 ## Activity Diagram
+Figure-1 below shows the activity diagram of AMP
+![Activity Diagram](https://static.wixstatic.com/media/6b165c_da4bc56df66a43f7999983d15aca7fa0~mv2.jpg)
 
 ## Class Diagram
 Figure-2 below shows the class diagram of AMP. <br>
