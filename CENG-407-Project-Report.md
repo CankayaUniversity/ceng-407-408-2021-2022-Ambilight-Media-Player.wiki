@@ -80,7 +80,7 @@
     *   [Brief Description of Figure](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Design-Description#brief-description-of-figure)
         *   [Graphical User Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Design-Description#graphical-user-interface)
         *   [Sound Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Design-Description#sound-design)
-*   [Environment](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Design-Description#environment)
+*   [Conclusion & Discussion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report/_edit#conclusion--discussion)
 
 [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification#references)
 
@@ -431,7 +431,7 @@ The following functionalities are included in our project:
 
 ## Overview of the Document
 
-*   The SDD is divided into partitions, and the contents of each partition are listed below. Part 2 is the systemdesign section, which describes the diagrams that comprise the system and architectural design of the project stages, displays design features, and explains the diagrams that comprise the system's exceptions and conditions. The third part User Interface Design. Part 4 is Use Case Realization. In this section, the block diagram of the system is drawn and briefly explained. The last part is about the Environment. 
+*   The SDD is divided into partitions, and the contents of each partition are listed below. Part 2 is the systemdesign section, which describes the diagrams that comprise the system and architectural design of the project stages, displays design features, and explains the diagrams that comprise the system's exceptions and conditions. The third part User Interface Design. Part 4 is Use Case Realization. In this section, the block diagram of the system is drawn and briefly explained. The last part is about the Discussion & Conclusion. 
 
 # System Design
 *   This system design section includes the Architectural Design of the system, the definition of the problem, which technologies are used, User Interface Design, and Hardware Design. Also, it contains various diagrams such as Sequence Diagram, Activity Diagram, Data Flow Diagram, Class Diagram.
@@ -498,11 +498,12 @@ The GUI design explains the relationship between the actors and the system. Ther
 ### Sound Design
 Sound design can be evaluated in two different classes. As Video Sound and Notification Sound. Video Sounds are sounds that vary depending on the video being played. Notification Sounds are the response sounds of the program when a certain action is taken from the program.
 
-# Environment
+# Conclusion & Discussion
+For the CENG407 coded graduation project, we explained the documentation process of the Ambilight Media Player project in detail in our report. The aim of this study is to create a product that works with smart lamps, is affordable and optimized, and will provide a good Ambilight environment with its synchronization. In the Literature Review, we searched for which algorithms, software languages and libraries we should use for our project. According to the results of our research, we will use Python, Yeelight API, K-Means, OpenCV, PyQt5. In our SRS document, we considered the requirements of our system and explained the necessary actions. We've identified use cases and schematics that show how the system will work. In our SDD document, we have determined the architecture of our interface, where we will perform the process of receiving, buffering, coloring and sending the image to the lamps over the network. In addition, we aimed to make our project more understandable and traceable by drawing diagrams showing our software architecture.
 
 
 
-# 3)	References<br>
+# 	References<br>
 [1] About Python. (2021, November 9). Python.Org. Retrieved November 1, 2021, from https://www.python.org/about/<br><br>
 [2] What Is Python Used For? A Beginner’s Guide. (2021, September 22). Coursera. Retrieved November 1, 2021, from https://www.coursera.org/articles/what-is-python-used-for-a-beginners-guide-to-using-python <br><br>
 [3] YeeLight library. (2020, June 17). Yeelight. Retrieved November 2, 2021, from https://yeelight.readthedocs.io/en/latest/ <br><br>
