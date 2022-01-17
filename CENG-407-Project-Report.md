@@ -12,7 +12,6 @@
   * [K-Means](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report#ck-means)
   * [PyQt5](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report#dpyqt5)
   * [OpenCV](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report#eopencv)
-  * [Flutter](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report#fflutter)
 
 
 - [Related Works](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report#2related-works)
@@ -113,8 +112,6 @@ PyQt is a GUI module that integrates the Qt C++ cross-platform framework to the 
 ## e)	OpenCV<br>
 OpenCV is a large open-source library for image processing, computer vision, and machine learning. Python, C++, Java, and other programming languages are supported by OpenCV. It can analyze images and videos to recognize objects, faces, and even human handwriting. **[7]** Many organizations, including Google, Amazon, Microsoft, and Toyota, use this library today. A large number of scholars and developers participate. It is simple to install on any operating system, including Windows, Ubuntu, and MacOS.
 
-## f)   Flutter
-Flutter is a Google-developed open source user interface platform. It is used to create cross-platform applications from a single codebase for Android, iOS, Linux, Mac, Windows, Google Web Platform, and the web. The Flutter framework is made up of two parts: a software development kit and a widget-based user interface library. Sliders, buttons, and text inputs are among the reusable UI elements in this package. Developers working with the Flutter framework will use the Dart programming language to create mobile apps. **[8]** Dart is a typed object programming language that focuses on front-end development, with a syntax similar to JavaScript.
 
 # 2)	Related Works<br>
 
