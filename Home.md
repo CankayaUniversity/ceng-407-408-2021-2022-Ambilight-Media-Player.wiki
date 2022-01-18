@@ -1,9 +1,24 @@
-Group Members:
+### Supervisor & Co Supervisor
+[Dr. Faris Serdar TAŞEL](http://www.cankaya.edu.tr/arama/cv_en/LecturerFarisSerdarTA%C5%9EEL.html)
+
+[Öğr.Gör. Efe ÇİFTÇİ](http://www.cankaya.edu.tr/akademik_birimler/cv/%C3%96%C4%9Fr.G%C3%B6r.Efe%C3%87%C4%B0FTC%C4%B0.html)
+
+### Group Members:
 
 - (201911406) Utku Yılmaz ([@utkuy-ceng](https://github.com/utkuy-ceng "@utkuy-ceng"))
 - (201811291) Emre Can Aşık ([@heisanengineer](https://github.com/heisanengineer "@heisanengineer"))
 - (201811252) Ayhan Arıcı ([@ayhanarici](https://github.com/ayhanarici "@ayhanarici"))
 - (201811251) Elif Akçayır ([@sunshinelif](https://github.com/sunshinelif "@sunshinelif"))
 - (201711050) Tonguç Berat Özel ([@tongucozel](https://github.com/tongucozel "@stongucozel"))
+
+### Contents
+
+- [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review)
+- [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Work-Plan)
+- [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification)
+- [Project Webpage](https://ambilightbp.wixsite.com/project)
+- [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Design-Description)
+- [Project Report 407 / (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/blob/main/AMP_PR.pdf)
+- [Project Report 407 / (WIKI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report)
 
 See sidebar for available documents.
