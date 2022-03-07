@@ -1,6 +1,6 @@
-**Utku Yılmaz**, **Emre Can Aşık**, **Elif Akçayır**, **Ayhan Arıcı**,**Tonguç Berat Özel**
+**Utku Yılmaz**, **Emre Can Aşık**, **Elif Akçayır**, **Ayhan Arıcı**
 
-{_c1911406_, _c1811291_, _c1811251_, _c1811252_, _c1711050_}@**student.cankaya.edu.tr**
+{_c1911406_, _c1811291_, _c1811251_, _c1811252_}@**student.cankaya.edu.tr**
 
 Department of Computer Engineering, Çankaya University
 
