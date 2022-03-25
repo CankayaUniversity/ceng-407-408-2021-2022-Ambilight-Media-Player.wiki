@@ -459,7 +459,7 @@ Figure-1 below shows the activity diagram of AMP
 ## Class Diagram
 Figure-2 below shows the class diagram of AMP. <br>
 
-![Class Diagram](https://github.com/utkuy-ceng/srs-pictures/blob/main/ALPlayerv0.3.jpg)
+![Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/raw/main/docs/version5uml.png)
 
 ## Sequence Diagram
 
