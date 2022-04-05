@@ -78,7 +78,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Play
 ## 6.8 Open Video File Button (OVFB.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|OVFB.BTN.01	|3.2.8	|M	|Select the 'Open File' button and make sure the video opens without any problems.
+|OVFB.BTN.01	|3.2.8	|H	|Select the 'Open File' button and make sure the video opens without any problems.
 ## 6.9 Show Settings Button (SSB.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
@@ -92,11 +92,11 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Play
 ## 6.10 About Us Button (AUB.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|AUB.BTN.01	|3.2.8	|M	|Select the 'About Us' button and confirm the window open.
+|AUB.BTN.01	|3.2.10	|M	|Select the 'About Us' button and confirm the window open.
 ## 6.11 Exit Button (EB.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|EB.BTN.01	|3.2.8	|M	|Select the 'EXIT' button and confirm the window close.
+|EB.BTN.01	|3.2.11	|M	|Select the 'EXIT' button and confirm the window close.
 
 # 7. Detailed Test Cases
 
