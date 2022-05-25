@@ -13,5 +13,5 @@
 - [Test Plan Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Test-Plan-Results)
 - [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-408-Project-Report)
 - [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Poster)
-- [Project Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Demo-Video)
+- [Project Demo Video](https://www.youtube.com/watch?v=z9fBjgzhMgM)
 - [ML Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/ML-Report)
