@@ -16,11 +16,19 @@
 ### Contents
 
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Literature-Review)
+- [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Work-Plan---407)
 - [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Project-Work-Plan---408)
 - [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Requirement-Specification)
 - [Project Webpage](https://ambilightbp.wixsite.com/project)
 - [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Software-Design-Description)
-- [Project Report 407 / (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/blob/main/AMP_PR.pdf)
+- [Project Report 407 / (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/blob/main/docs/AMP_PR.pdf)
 - [Project Report 407 / (WIKI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/CENG-407-Project-Report)
+- [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/wiki/Test-Plan)
+- [Installation Guide](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/blob/main/docs/amp_installguide.pdf)
+- [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Player/blob/main/docs/amp_usersmanual.pdf)
+- [Project Demo Video](https://www.youtube.com/watch?v=z9fBjgzhMgM)
+
+
+
 
 See sidebar for available documents.
