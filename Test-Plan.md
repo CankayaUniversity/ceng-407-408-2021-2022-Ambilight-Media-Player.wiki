@@ -100,11 +100,303 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Ambilight-Media-Play
 
 # 7. Detailed Test Cases
 
-Broken tables will be fixed and published again.
+<html>
+<body>
+<!--StartFragment-->
 
-# 8. Test Results
-Test implementations are not yet complete.
+TC ID | MRRB.BTN.01
+-- | --
+Purpose | Go to recent video stays below the current video.
+Requirements | There should be recent videos.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running
+Cleanup | Shut down the Ambilight Media Player.
 
+<!--EndFragment-->
+</body>
+</html>
 
+<html>
+<body>
+<!--StartFragment-->
 
-Test implementations are not yet complete.
+TC ID | MRLB.BTN.01
+-- | --
+Purpose | Go to recent video stays above the current video.
+Requirements | There should be recent videos.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+TC ID | VOMB.BTN.01
+-- | --
+Purpose | Unmute the video.
+Requirements | There should be a playing video.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running and video should be playing.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+TC ID | VOMB.BTN.02
+-- | --
+Purpose | Mute the video.
+Requirements | There should be a playing video.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running and video should be playing.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+TC ID | FRB.BTN.01
+-- | --
+Purpose | Fast rewind the video.
+Requirements | There should be a playing video.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running and video should be playing.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+TC ID | FFB.BTN.01
+-- | --
+Purpose | Fast forward the video.
+Requirements | There should be a playing video.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running and video should be playing.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | PPB.BTN.01
+-- | --
+Purpose | Play the selected video.
+Requirements | There should be a an imported video.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system explorer.
+Setup | System should be running and there must be a video on system explorer.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+TC ID | PPB.BTN.02
+-- | --
+Purpose | Pause the selected video.
+Requirements | There should be a an imported video.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running and video should be playing.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | FSB.BTN.01
+-- | --
+Purpose | Fit the video to fullscreen in correct resolutions.
+Requirements | There should be a an imported video.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | System should be running and video should be selected.
+Cleanup | Double click or reuse of FSB.BTN.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | OVFB.BTN.01
+-- | --
+Purpose | Open the selected video.
+Requirements | There should be a video on system explorer.
+Priority | H
+Estimated Time Needed | 1 sec
+Dependency | A valid video on system.
+Setup | There should be a video on system explorer.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | SSB.BTN.01
+-- | --
+Purpose | Display the settings menu.
+Requirements | Program should be running.
+Priority | H
+Estimated Time Needed | 1 sec
+Dependency | Settings.ini
+Setup | Settings file can be called or should be created by system automatically.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | SSB.BTN.02
+-- | --
+Purpose | Select the number of bulbs which user has.
+Requirements | Program should be running.
+Priority | H
+Estimated Time Needed | 1 sec
+Dependency | Settings.ini
+Setup | Number of bulbs shold be known by user.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | SSB.BTN.03
+-- | --
+Purpose | Get the IP Addresses of bulbs.
+Requirements | Program should be running and bulbs should be connected to Wi-Fi.
+Priority | H
+Estimated Time Needed | 1 sec
+Dependency | Settings.ini
+Setup | Bulbs should be connected to Wi-Fi and defined with IP Addresses.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | SSB.BTN.04
+-- | --
+Purpose | Input the IP Addresses of bulbs.
+Requirements | Program should be running and bulbs should be connected to Wi-Fi.
+Priority | H
+Estimated Time Needed | 1 sec
+Dependency | Settings.ini
+Setup | Bulbs should be connected to Wi-Fi and defined with IP Addresses.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | SSB.BTN.05
+-- | --
+Purpose | Save the defined settings.
+Requirements | Program should be running and changes should be done.
+Priority | H
+Estimated Time Needed | 1 sec
+Dependency | Settings.ini
+Setup | Bulb settings should be changed.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | SSB.BTN.06
+-- | --
+Purpose | Close the settings panel without saving changes.
+Requirements | Program should be running.
+Priority | H
+Estimated Time Needed | 1 sec
+Dependency | Settings.ini
+Setup | System should be running.
+Cleanup | Shut down the Ambilight Media Player.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | AUB.BTN.01
+-- | --
+Purpose | Display the contributors and the features of project.
+Requirements | Program should be running.
+Priority | L
+Estimated Time Needed | 1 sec
+Dependency | Content in about us.
+Setup | Contributors and features should be defined.
+Cleanup | Close button at top right.
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+
+TC ID | EB.BTN.01
+-- | --
+Purpose | Shut down the Ambilight Media Player.
+Requirements | Program should be running.
+Priority | M
+Estimated Time Needed | 1 sec
+Dependency | -
+Setup | Program should be running.
+Cleanup | Close button at top right.
+
+<!--EndFragment-->
+</body>
+</html>
