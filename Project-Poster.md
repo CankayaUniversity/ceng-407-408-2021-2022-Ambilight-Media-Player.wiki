@@ -1,1 +1,2 @@
-<img width="525" alt="AMPPoster" src="https://user-images.githubusercontent.com/93338158/170594255-d0e7dfea-5771-49da-8077-492851cc0b63.png">
+![ProjectPoster](https://user-images.githubusercontent.com/93338158/170604543-12127b4b-4dc0-4ce0-8efc-b0e3035b2614.png)
+
