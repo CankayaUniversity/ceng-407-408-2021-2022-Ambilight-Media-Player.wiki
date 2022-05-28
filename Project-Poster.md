@@ -1,1 +1,2 @@
-![AfisBlurEffectPre](https://user-images.githubusercontent.com/93338158/170827450-6bded6b1-1b2e-44d5-9996-b6d817d5753a.png)
+<img width="763" alt="ProjectPosterPrev" src="https://user-images.githubusercontent.com/93338158/170843070-9f599990-1c21-4ddc-a356-1820a8702222.png">
+
