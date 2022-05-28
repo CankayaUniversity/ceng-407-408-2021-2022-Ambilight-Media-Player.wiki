@@ -1,2 +1,2 @@
-![ProjectPoster](https://user-images.githubusercontent.com/93338158/170604543-12127b4b-4dc0-4ce0-8efc-b0e3035b2614.png)
+<img width="681" alt="ProjectPosterNew" src="https://user-images.githubusercontent.com/93338158/170827405-26129e0a-3353-4032-b7de-9af80ac2618a.png">
 
